@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Ray Zhang - Embedded AI, FPGA, Computer Vision and n8n automation">
+  <title>Ray Zhang — Embedded AI, FPGA, Computer Vision, n8n Automation</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050816"/>
+      <stop offset="0.55" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0e2238"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.28"/>
+  <circle cx="1030" cy="30" r="260" fill="#0ea5e9" opacity="0.10"/>
+  <circle cx="40" cy="330" r="220" fill="#6366f1" opacity="0.10"/>
+
+  <g fill="none" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="1.5">
+    <path d="M 0 56 H 60 V 28 H 160"/>
+    <path d="M 0 262 H 44 V 230 H 110"/>
+    <path d="M 1050 320 V 286 H 1120 V 250 H 1200"/>
+    <path d="M 1080 0 V 42 H 1130 V 76 H 1200"/>
+  </g>
+  <g fill="#22d3ee">
+    <circle cx="160" cy="28" r="3" opacity="0.6"/>
+    <circle cx="110" cy="230" r="3" opacity="0.6"/>
+    <circle cx="1120" cy="250" r="3" opacity="0.6"/>
+    <circle cx="1130" cy="76" r="3" opacity="0.6"/>
+  </g>
+
+  <g transform="translate(76 94)">
+    <rect x="0" y="0" width="128" height="128" rx="26" fill="#0b1220" stroke="url(#accent)" stroke-width="2.5"/>
+    <text x="64" y="83" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="48" font-weight="800" fill="#e0f2fe">RZ</text>
+  </g>
+  <g stroke="#22d3ee" stroke-opacity="0.55" stroke-width="2">
+    <path d="M 60 118 H 76"/>
+    <path d="M 60 142 H 76"/>
+    <path d="M 60 166 H 76"/>
+    <path d="M 60 190 H 76"/>
+    <path d="M 204 118 H 220"/>
+    <path d="M 204 142 H 220"/>
+    <path d="M 204 166 H 220"/>
+    <path d="M 204 190 H 220"/>
+    <path d="M 104 78 V 94"/>
+    <path d="M 128 78 V 94"/>
+    <path d="M 152 78 V 94"/>
+    <path d="M 176 78 V 94"/>
+    <path d="M 104 222 V 238"/>
+    <path d="M 128 222 V 238"/>
+    <path d="M 152 222 V 238"/>
+    <path d="M 176 222 V 238"/>
+  </g>
+
+  <text x="250" y="132" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" letter-spacing="4.5" fill="#7dd3fc">HELLO, I'M</text>
+  <text x="246" y="198" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="1.5" fill="#f8fafc">RAY ZHANG</text>
+  <rect x="249" y="211" width="420" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="248" y="246" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" fill="#cbd5e1">Embedded Systems · FPGA · Computer Vision · Edge AI</text>
+  <text x="248" y="278" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" fill="#7dd3fc">n8n Automation · AI Agents · Chengdu, China</text>
+  <text x="1152" y="38" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="15" letter-spacing="1" fill="#94a3b8">github.com/Rayz1119</text>
+  <rect x="0" y="318" width="1200" height="2" fill="url(#accent)" opacity="0.85"/>
+</svg>
