@@ -64,19 +64,6 @@ I'm a Communication Engineering undergraduate focused on **embedded systems, FPG
 | 📈 [fpga-distortion-measurement](https://github.com/Rayz1119/fpga-distortion-measurement) | DDS signal generation, equal-precision frequency measurement, 128× integer-period sampling, FIFO/UART upload, and MATLAB FFT/THD analysis | Verilog · FPGA · DDS · UART · MATLAB |
 | 👁️ [yolov10-atlas200-deployment](https://github.com/Rayz1119/yolov10-atlas200-deployment) | YOLOv10s single-class person detection on Atlas 200I DK A2: C++ ACL asynchronous inference, V4L2 capture, and FFmpeg RTSP streaming | YOLOv10 · CANN · AscendCL · RTSP |
 
-## 💼 Experience Highlights
-
-- **Intelligent Table Tennis Ball Collection Robot — Lead & First Author** (Apr 2025 – Jun 2026)  
-  Provincial College Students' Innovation and Entrepreneurship Training Program. Designed a heterogeneous Raspberry Pi 5 + STM32F405 architecture that reduced total cost by ~50% versus commercial solutions and achieved a 95.2% collection success rate. Improved the YOLOv8n-CA lightweight detector to 29 FPS / 95.3% accuracy; designed a CRC + ARQ reliable communication protocol with 47 ms end-to-end latency; resulted in a first-author paper.
-
-- **Real-Time Object Detection on Atlas 200I DK A2 — Team Lead** (Dec 2025 – Jun 2026)  
-  Independently built the C++ inference program, dataset annotation, and training; implemented AscendCL asynchronous inference, YOLOv10 / CenterNet post-processing, RTSP streaming, ATC ONNX→OM conversion, and board deployment. Addressed GPU memory constraints with gradient accumulation and long-tail classes with Focal Loss; iterated end-to-end latency from ~1.5 s down to 300–500 ms.
-
-- **n8n Automation Workflow Matrix & Enterprise AI Agent** (Apr 2025 – Mar 2026)  
-  Built 300+ reusable n8n workflows covering web scraping, image generation, NocoDB data processing, and audio/video synthesis; integrated a Chinese–Thai bilingual e-commerce agent with task dispatch, model-based scoring, radar and class-comparison charts, TTS playback, and database storage. Cut evaluation turnaround from 2 days to 15 minutes and reduced manual intervention by 85%; processed 200+ videos and generated 150+ visual reports with a <2% failure rate, delivering the system to an enterprise.
-
-- **FPGA Real-Time Video Edge Detection** (Apr 2026 – Jul 2026)  
-  Built an OV5640 → SDRAM ping-pong buffer → VGA pipeline in Quartus and Verilog, with grayscale, 3×3 Gaussian filtering, and Sobel edge detection at 1 pixel/clk. Moved Sobel to the 8-bit grayscale domain with an adjustable threshold; designed multi-mode key interaction, HUD overlays, and synchronized WS2812 LED matrix animations; resolved cross-clock-domain synchronization and timing closure.
 
 ## 📄 Publication
 
@@ -84,13 +71,6 @@ I'm a Communication Engineering undergraduate focused on **embedded systems, FPG
 
 *First author · China Machinery Industry Federation*
 
-## 🎓 Education & Honors
-
-**Sichuan Normal University** · B.Eng. candidate in Communication Engineering (Sep 2023 – Present)
-
-- **Provincial awards**: Second Prize in the 12th Datang Cup (Sichuan Division); Second Prize in the 13th College Student New Generation Information and Communication Technology Competition (Sichuan Province); Second Prize in the 4th SFLEP "Word Master" College English Vocabulary Competition (Sichuan Division); Outstanding Award in the May Day Mathematical Modeling Contest (Provincial Level).
-- **University awards**: Third-Class Scholarship; Outstanding Youth League Cadre; Outstanding Student Cadre; Second Prize in the Challenge Cup (University Level).
-- **English**: CET-4 / CET-6 · **Campus role**: Deputy Secretary-General, University Youth League Committee Secretariat (Sep 2024 – Jun 2025).
 
 ## 📊 GitHub Stats
 
