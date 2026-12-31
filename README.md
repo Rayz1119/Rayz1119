@@ -78,11 +78,11 @@ A collection of five practical, **compound n8n workflows** that combine multiple
 | 🚨 [Crypto Anomaly Alert](https://github.com/Rayz1119/n8n-compound-workflows/blob/main/workflows/crypto-anomaly-alert.json) | Every 5 min | Tracks 24h price change and RSI(14) from CoinGecko with per-coin cooldown alerts |
 | 🔎 [Web Change Watcher](https://github.com/Rayz1119/n8n-compound-workflows/blob/main/workflows/web-change-watcher.json) | Hourly | Detects page changes by content hashing and summarizes the diff with an LLM |
 
-## 🧪 Digital IC Frontend Flow
+## 🧪 n8n-digital-frontend-workflows
 
 A ten-stage digital IC frontend flow orchestrated by **n8n** — spec & input check → Lint → CDC → simulation & coverage → formal verification → synthesis → equivalence checking → gate-level simulation → DFT rules → STA & power. Built on open-source tools (Verilator, Yosys, Icarus Verilog, OpenSTA), with fail-fast reporting, an automatic handoff package, offline tests, and an optional Docker Compose deployment.
 
-➡️ **[ic-frontend-flow](https://github.com/Rayz1119/ic-frontend-flow)**
+➡️ **[n8n-digital-frontend-workflows](https://github.com/Rayz1119/n8n-digital-frontend-workflows)**
 
 ## 📄 Publication
 
