@@ -64,6 +64,19 @@ I'm a Communication Engineering undergraduate focused on **embedded systems, FPG
 | 📈 [fpga-distortion-measurement](https://github.com/Rayz1119/fpga-distortion-measurement) | DDS signal generation, equal-precision frequency measurement, 128× integer-period sampling, FIFO/UART upload, and MATLAB FFT/THD analysis | Verilog · FPGA · DDS · UART · MATLAB |
 | 👁️ [yolov10-atlas200-deployment](https://github.com/Rayz1119/yolov10-atlas200-deployment) | YOLOv10s single-class person detection on Atlas 200I DK A2: C++ ACL asynchronous inference, V4L2 capture, and FFmpeg RTSP streaming | YOLOv10 · CANN · AscendCL · RTSP |
 
+## ⚡ n8n Compound Workflows
+
+A collection of five practical, **compound n8n workflows** that combine multiple data sources, AI steps, conditional logic and notifications. No community nodes are required — secrets are read from environment variables and state is stored with workflow static data.
+
+➡️ **[n8n-compound-workflows](https://github.com/Rayz1119/n8n-compound-workflows)**
+
+| Workflow | Trigger | What it does |
+| --- | --- | --- |
+| 📰 [AI News Radar](https://github.com/Rayz1119/n8n-compound-workflows/blob/main/workflows/ai-news-radar.json) | Daily 08:00 | Merges two RSS feeds, summarizes and scores items with an LLM, and notifies only when the batch is worth it |
+| 📊 [GitHub Repo Health Monitor](https://github.com/Rayz1119/n8n-compound-workflows/blob/main/workflows/github-repo-health-monitor.json) | Weekly | Pulls repository metrics from the GitHub API, computes a health score, and generates an AI weekly review |
+| 🧭 [Smart Form Router](https://github.com/Rayz1119/n8n-compound-workflows/blob/main/workflows/smart-form-router.json) | Webhook | Classifies form submissions with AI and routes them to GitHub Issues, Slack, a CRM or Telegram |
+| 🚨 [Crypto Anomaly Alert](https://github.com/Rayz1119/n8n-compound-workflows/blob/main/workflows/crypto-anomaly-alert.json) | Every 5 min | Tracks 24h price change and RSI(14) from CoinGecko with per-coin cooldown alerts |
+| 🔎 [Web Change Watcher](https://github.com/Rayz1119/n8n-compound-workflows/blob/main/workflows/web-change-watcher.json) | Hourly | Detects page changes by content hashing and summarizes the diff with an LLM |
 
 ## 📄 Publication
 
